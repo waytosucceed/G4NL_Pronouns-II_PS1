@@ -1,0 +1,242 @@
+{
+  "heading": "G4_Pronouns-II",
+  "topics": [
+    {
+      "heading": "Pronouns-II",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Choose the sentence that correctly uses \"these.\"",
+    "options": [
+      { "text": "These is her book." },
+      { "text": "These are her books." },
+      { "text": "These be her books." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Choose the correct possessive pronoun to complete the sentence.<br>This lunchbox belongs to my friend. It is _____.",
+    "options": [
+      { "text": "hers" },
+      { "text": "yours" },
+      { "text": "mine" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Choose the correct demonstrative pronoun to complete the sentence.<br>_____ shoes are too small for me.",
+    "options": [
+      { "text": "These" },
+      { "text": "This" },
+      { "text": "That" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Which of the following is a demonstrative pronoun?",
+    "options": [
+      { "text": "He" },
+      { "text": "This" },
+      { "text": "Ours" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Choose the correct possessive pronoun to complete the sentence.<br>This phone is not mine. It is _____.",
+    "options": [
+      { "text": "yours" },
+      { "text": "ours" },
+      { "text": "its" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "Choose the sentence that uses a possessive pronoun correctly.",
+    "options": [
+      { "text": "That pencil is her." },
+      { "text": "That pencil is hers." },
+      { "text": "That pencil is she." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "Choose the correct demonstrative pronoun to complete the sentence.<br>_____ are my cousins over there.",
+    "options": [
+      { "text": "Those" },
+      { "text": "These" },
+      { "text": "That" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "Choose the correct possessive pronoun to complete the sentence.<br>This car belongs to my dad. It is _____.",
+    "options": [
+      { "text": "his" },
+      { "text": "hers" },
+      { "text": "my" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "Which demonstrative pronoun would you use for objects far away?",
+    "options": [
+      { "text": "These" },
+      { "text": "This" },
+      { "text": "Those" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "Choose the correct demonstrative pronoun to complete the sentence.<br>_____ are not my socks.",
+    "options": [
+      { "text": "Those" },
+      { "text": "That" },
+      { "text": "This" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "What type of pronoun is \"mine\"?",
+    "options": [
+      { "text": "Possessive" },
+      { "text": "Demonstrative" },
+      { "text": "Personal" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Choose the correct possessive pronoun to complete the sentence.<br>That lunchbox belongs to you. It is _____.",
+    "options": [
+      { "text": "yours" },
+      { "text": "mine" },
+      { "text": "she" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "What is the function of \"yours\" in the sentence: \"Is this book yours?\"",
+    "options": [
+      { "text": "Demonstrative pronoun" },
+      { "text": "Possessive pronoun" },
+      { "text": "Singular personal pronoun" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "Choose the correct demonstrative pronoun to complete the sentence.<br>_____ are not my pants.",
+    "options": [
+      { "text": "Those" },
+      { "text": "That" },
+      { "text": "This" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "Choose the correct demonstrative pronoun to complete the sentence.<br>_____ is my favourite song.",
+    "options": [
+      { "text": "This" },
+      { "text": "These" },
+      { "text": "Those" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "Identify the sentence with both a possessive and a demonstrative pronoun.",
+    "options": [
+      { "text": "That dog is mine." },
+      { "text": "That is my dog." },
+      { "text": "The dog is barking." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "Choose the correct possessive pronoun to complete the sentence. <br>This bag is not mine; it is ______. ",
+    "options": [
+      { "text": "her" },
+      { "text": "hers" },
+      { "text": "she" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "Choose the correct demonstrative pronoun to complete the sentence.<br>_____ is the best pizza I’ve ever had!",
+    "options": [
+      { "text": "These" },
+      { "text": "This" },
+      { "text": "Those" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "Which sentence has an incorrect use of a demonstrative pronoun?",
+    "options": [
+      { "text": "These are fun games." },
+      { "text": "That is my pencil." },
+      { "text": "Those is my friends." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "Choose the correct possessive pronoun to complete the sentence.<br>That cat belongs to the Austin’s family. It is _____.",
+    "options": [
+      { "text": "theirs" },
+      { "text": "his" },
+      { "text": "hers" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 21,
+    "question": "What does the word glancing mean?",
+    "options": [
+      { "text": "Staring for a long time" },
+      { "text": "Looking quickly or briefly" },
+      { "text": "Closing your eyes" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "What does the word gripping mean?",
+    "options": [
+      { "text": "Holding something tightly" },
+      { "text": "Dropping something suddenly" },
+      { "text": "Throwing something far" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 23,
+    "question": "What does the word stumble mean?",
+    "options": [
+      { "text": "To walk confidently" },
+      { "text": "To trip or lose balance" },
+      { "text": "To run very fast" }
+    ],
+    "answer": 1
+  }
+]
+
+
+    }
+  ]
+}
